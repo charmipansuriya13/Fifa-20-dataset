@@ -219,5 +219,3 @@ This project demonstrates the application of Unsupervised Machine Learning for a
 By implementing and comparing K-Means, Hierarchical Clustering and DBSCAN, K-Means was identified as the best initial model. Hyperparameter tuning further improved its performance.
 
 The Streamlit application makes it easier to analyse new players and identify their playing characteristics through cluster prediction.
-
-**If you find this project useful, don't forget to give it a ⭐!**
